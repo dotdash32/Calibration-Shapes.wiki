@@ -13,7 +13,7 @@ These scripts can be copied into the scripts directory via the function **Copy S
 
 Description:  postprocessing-script to easily define an Temptower and not use 10 changeAtZ-scripts
 
- The default initial values (220,-5,38,4) are set for this temptower PLA model [PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA.stl) . (With a layer height of **0.2 mm**)
+ The default initial values (220,-5,52,5) are set for this temptower PLA model [PLA TempTower 220 - 180°C](https://github.com/5axes/Calibration-Shapes/blob/master/models/TempTowerPLA.stl) . (With a layer height of **0.16 mm**)
 
 - Possibility to define also a Fan Tower , Fan percentage speed indicate with semi-colon as seprator
 
@@ -48,13 +48,13 @@ For a **Layer Height** of **0.16 mm**, the base of the tower will be obtain with
 In the script you must set :
 - Change Layer Offset : **5**
 
-Each step will be slice with 48 Layers
-![Change Layer](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/TempFanLayer53.jpg)
+Each step will be slice with 52 Layers
+![Change Layer](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/TempFanLayer57.jpg)
 
 In the script you must set :
-- Change Layer : **48**
+- Change Layer : **52**
 
-You can control the second change of Printing temperature at the height of **53 = 48 + 5**.
+You can control the second change of Printing temperature at the height of **57 = 52 + 5**.
 
 First value (220°C) have been set at the layer N°5.
 

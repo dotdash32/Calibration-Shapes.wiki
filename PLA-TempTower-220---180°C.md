@@ -19,7 +19,7 @@ Settings in the script for a Layer Height : 0.16 (Initial Layer Height : 0.2)
 
 ### Note
 
-After the use of the Postprocessing Script, don't forget to remove it for your next project !
+After the use of the Postprocessing Script, **don't forget to remove it for your next project !**
 
 ## Printing Conditions
      - Nozzle Size : 0.4
@@ -29,6 +29,8 @@ After the use of the Postprocessing Script, don't forget to remove it for your n
      - Wall Line Count : 3
      - Top/Bottom Thickness : 0.8 mm
      - Enable Bridge Settings : True
+     - Use adaptative layers : False
+
 
 **Printing Time = 1h55mn**
 
@@ -38,4 +40,12 @@ The goal is to choose the highest temperature possible that doesn't produce arti
 
 First, you have to analyse the tower. Each floor has the according temperature written on it.
 
+## Notes
 
+Check that the option **Use Adaptive Layer** is not active. Since the release 1.2.4 when a Tower Model is used, the plugin check if this parameter is not set. If the parameter is set to true then the value is changed and a message is displayed :
+
+![Message adaptive](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/message-adaptive.jpg)
+
+This model have been designed to be print with a 0.4 Nozzle. If you want to use the same model, with a bigger nozzle you can do it by activating the option "Remove all holes" in the Mesh fixe section. As many user are opening an issue for that, since the relase 1.2.5 this parameter is automaticaly activated for this model if your nozzle size is bigger than 0.4mm . In this case an erro message is displayed in Cura :
+
+![Message adaptive](https://github.com/5axes/Calibration-Shapes/blob/master/images_result/message-meshfix_union_all_remove_holes.jpg)
