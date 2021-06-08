@@ -49,10 +49,11 @@ Overall, the supports go in increasing difficulty:
      - Support Structure : Normal
      - Support Placement : Everywhere
 
-Beyond enable support, you must figure out what support settings work best for your printer and filament.  This test is explicitly designed for Normal support structure, but will work for Tree supports to an extend.
+Beyond enable support, you must figure out what support settings work best for your printer and filament.  
 
-%% TODO: figure out limits of tree supports.
+This test is explicitly designed for Normal support structure, but will work for Tree supports to an extent.  Tree Supports need to have a very shallow angle in order for them to test Everywhere placement.  Tree placement is also slightly harder to predict, so the shadows would need to be much larger to always be on top of the model, and the support is less likely to be isolated between each test section.
+
 
 **Printing Time = 1 hr 0 min** (single extruder)
 
-**Printing Time = 40 min** (dual extruder)
+**Printing Time = 40 min** (dual extruder, does not include toolchanges)
