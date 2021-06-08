@@ -4,6 +4,10 @@ Author : [dotdash32](https://github.com/dotdash32)
 
 This part is designed to allow simple testing of support structures.  It has four arms, which each test a different aspect of the support structure.  It is designed to help dial in support settings to save to your profile.
 
+[Support Test part](https://github.com/dotdash32/Calibration-Shapes/blob/SupportTest/models/SupportTest.stl)
+
+![SCAD model](https://raw.githubusercontent.com/dotdash32/Calibration-Shapes/SupportTest/images/SupportTest_SCAP.jpg)
+
 ### Geometries
 
 All tests are pushed away from the central support tower, and are dropped below the roof.  This means that without support, the print will fail.  Since the parts start printing in mid-air, bridging abilities will not affect part quality.
@@ -38,6 +42,8 @@ Overall, the supports go in increasing difficulty:
 
 
 ### Printing Conditions
+
+![Cura image](https://raw.githubusercontent.com/dotdash32/Calibration-Shapes/SupportTest/images/SupportTest_Cura.jpg)
 
      - Nozzle Size : 0.4
      - Layer Height : 0.2
