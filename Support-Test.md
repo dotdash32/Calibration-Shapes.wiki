@@ -24,6 +24,18 @@ Two arms have a small platform below them.  This aids in bed adhesion, but also 
 
 - Everywhere
     - Two arms with an enlarged shadow of below them.  Support material must either come in from the sides (tree), or be built on top of the existing model.  This aims to test how well the support works on top of the model, both adhesion and removal.
+    - Underneath the cube, there is a flat section.  This tests support between two flat surfaces, which is the easiest to clean up.
+    - Underneath the sphere is another sphere, a complex surface above and below.
+
+Overall, the supports go in increasing difficulty:
+
+| |Support Attachment | Supported Model |
+|---|---|---|
+|1| Buildplate Based | Flat Bottom|
+|2| Buildplate Based | Curved Bottom |
+|3| Flat Top | Flat Bottom |
+|4| Curved Top | Curved Bottom| 
+
 
 ### Printing Conditions
 
