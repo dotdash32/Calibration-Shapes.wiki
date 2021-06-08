@@ -1,18 +1,46 @@
-Sample part to test support adhesion and detachment
+Sample part to test support structures
 
 Author : [dotdash32](https://github.com/dotdash32)
 
-This part tests four support types.  Floating Sphere and Floating Cube, and Touching Buildplate and Everywhere support placement.
+This part is designed to allow simple testing of support structures.  It has four arms, which each test a different aspect of the support structure.  It is designed to help dial in support settings to save to your profile.
+
+### Geometries
+
+All tests are pushed away from the central support tower, and are dropped below the roof.  This means that without support, the print will fail.  Since the parts start printing in mid-air, bridging abilities will not affect part quality.
 
  - Floating Sphere
-    - This is a hemisphere placed on a riser.  It tests support detachment from complex curved surfaces.
+    - A hemisphere to test supports on complex curved surfaces.
 
 - Floating Cube
 
-    - A floating cube placed on a riser.  It tests support detachment for flat areas.
+    - A cuboid to test supports on larger flat surfaces.
+
+### Support Placements
+
+Two arms have a small platform below them.  This aids in bed adhesion, but also allows testing of support on top of the model.
 
 - Touching Buildplate
-    - Both Sphere and Cube have an arm where they are directly over the buildplate, for no floor testing.
+    - Two arms that have nothing below them, support material is built from the bed directly up to the structure.
 
 - Everywhere
-    - Both Sphere and Cube over a platform of the printed part.  To test support removal above and below.
+    - Two arms with an enlarged shadow of below them.  Support material must either come in from the sides (tree), or be built on top of the existing model.  This aims to test how well the support works on top of the model, both adhesion and removal.
+
+### Printing Conditions
+
+     - Nozzle Size : 0.4
+     - Layer Height : 0.2
+     - Initial Layer Height : 0.2
+     - Line Width : 0.4
+     - Wall Line Count : 4
+     - Top/Bottom Thickness : 0.8 mm
+     - Generate Support : True
+     - Support Structure : Normal
+     - Support Placement : Everywhere
+
+Beyond enable support, you must figure out what support settings work best for your printer and filament.  This test is explicitly designed for Normal support structure, but will work for Tree supports to an extend.
+
+%% TODO: figure out limits of tree supports.
+
+**Printing Time = 1 hr 0 min** (single extruder)
+
+**Printing Time = 40 min** (dual extruder)
